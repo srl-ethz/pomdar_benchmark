@@ -19,6 +19,7 @@ And here are in-depth visual guides for some specific items that are harder to a
 ![](figures/continuous_configuration.JPG)
 ![](figures/horizontal_configuration_items.JPG)
 ![](figures/horizontal_configuration_structure.JPG)
+![](figures/vertical_holder_grasping_tasks.png)
 
 ---
 
